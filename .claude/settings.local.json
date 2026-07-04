@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:share.google)",
+      "WebFetch(domain:www.sundaygroup.in)",
+      "WebFetch(domain:www.radissonhotels.com)",
+      "mcp__Claude_Preview__preview_start",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(python3 -c \":*)",
+      "Bash(ls /Users/deep/Desktop/Deep_Electricals/*.png /Users/deep/Desktop/Deep_Electricals/*.jpg /Users/deep/Desktop/Deep_Electricals/*.webp)"
+    ]
+  }
+}
